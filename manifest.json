@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Google Scholar Scraper",
+  "version": "1.0",
+  "description": "Scrape author articles from Google Scholar",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "*://scholar.google.com/*",
+    "*://scholar.google.*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://scholar.google.com/citations?*", 
+        "*://scholar.google.co.uk/citations?*", 
+        "*://scholar.google.ca/citations?*", 
+        "*://scholar.google.com.au/citations?*",
+        "*://scholar.google.fr/citations?*",
+        "*://scholar.google.de/citations?*",
+        "*://scholar.google.es/citations?*",
+        "*://scholar.google.it/citations?*",
+        "*://scholar.google.nl/citations?*",
+        "*://scholar.google.jp/citations?*",
+        "*://scholar.google.cn/citations?*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 300px; padding: 10px; font-family: 'Segoe UI', Arial, sans-serif; }
+    h3 { margin-top: 0; }
+    button { width: 100%; margin-bottom: 8px; padding: 8px; cursor: pointer; background-color: #0078d4; color: white; border: none; border-radius: 4px; }
+    button:disabled { background-color: #ccc; cursor: not-allowed; }
+    #status { margin-top: 10px; font-size: 12px; color: #666; white-space: pre-wrap; }
+    .hidden { display: none; }
+    .secondary { background-color: #f3f2f1; color: #333; border: 1px solid #e1dfdd; }
+  </style>
+</head>
+<body>
+  <h3>Google Scholar Scraper</h3>
+  <div id="controls">
+    <button id="loadAll">1. Load All Articles</button>
+    <button id="scrape" class="secondary">2. Scrape Data</button>
+    <button id="download" class="hidden">3. Download CSV</button>
+  </div>
+  <div id="status">Ready. Go to an author's profile page.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
